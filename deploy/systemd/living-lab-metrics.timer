@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh Living Lab deterministic metrics every 5 minutes
+
+[Timer]
+OnBootSec=1m
+OnUnitActiveSec=5m
+Unit=living-lab-metrics.service
+
+[Install]
+WantedBy=timers.target

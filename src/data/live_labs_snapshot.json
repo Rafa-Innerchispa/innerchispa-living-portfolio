@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-11T20:32:32.780839+00:00",
+  "collected_at_utc": "2026-12-11T20:46:24.583249+00:00",
   "labs": [
     {
       "id": "inneros-evolution",
@@ -15,37 +15,8 @@
       "public_url": "https://lab.innerchispa.us/labs/artificial-life",
       "status": "online",
       "total_worlds_configured": 12,
-      "total_ticks_executed": 1424768,
-      "active_worlds": [
-        {
-          "world_id": "genesis",
-          "name": "Genesis",
-          "tick": 356198,
-          "population": 220,
-          "max_generation": 3657
-        },
-        {
-          "world_id": "scarcity",
-          "name": "Scarcity",
-          "tick": 356198,
-          "population": 180,
-          "max_generation": 3665
-        },
-        {
-          "world_id": "cooperation",
-          "name": "Cooperation",
-          "tick": 356198,
-          "population": 220,
-          "max_generation": 3641
-        },
-        {
-          "world_id": "rival_tribes",
-          "name": "Rival Tribes",
-          "tick": 356198,
-          "population": 230,
-          "max_generation": 3671
-        }
-      ]
+      "total_ticks_executed": 1425455,
+      "active_worlds": []
     },
     {
       "id": "creatorcore-studio",

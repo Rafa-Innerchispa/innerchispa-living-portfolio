@@ -1,4 +1,4 @@
-"""Durable SQLite event queue with deduplication, bounded retries, and traceability."""
+"""Durable SQLite event queue with crash recovery, deduplication, non-depleting Qwen deferral, and traceability."""
 from __future__ import annotations
 
 import hashlib
@@ -27,6 +27,7 @@ class LivingLabQueue:
         self.conn.row_factory = sqlite3.Row
         self.conn.execute("PRAGMA journal_mode=WAL")
         self._init_schema()
+        self.recover_interrupted_processing()
 
     def _init_schema(self) -> None:
         self.conn.executescript(
@@ -56,6 +57,11 @@ class LivingLabQueue:
                 public_url TEXT NOT NULL,
                 updated_at TEXT NOT NULL
             );
+            CREATE TABLE IF NOT EXISTS sync_state (
+                source TEXT PRIMARY KEY,
+                cursor_value TEXT NOT NULL,
+                updated_at TEXT NOT NULL
+            );
             CREATE TABLE IF NOT EXISTS audit_runs (
                 run_id TEXT PRIMARY KEY,
                 event_id TEXT,
@@ -67,6 +73,36 @@ class LivingLabQueue:
             """
         )
         self.conn.commit()
+
+    def recover_interrupted_processing(self) -> int:
+        """Reset any rows stuck in 'processing' after a crash/restart back to 'pending'."""
+        rows = self.conn.execute("SELECT event_id FROM events WHERE status = 'processing'").fetchall()
+        if not rows:
+            return 0
+        now = _now()
+        with self.conn:
+            for r in rows:
+                self.conn.execute(
+                    "UPDATE events SET status='pending', last_error='recovered_after_restart', updated_at=? WHERE event_id=?",
+                    (now, r["event_id"]),
+                )
+                self._audit(r["event_id"], "recover_interrupted", True, {"reason": "process_restart"})
+        return len(rows)
+
+    def get_sync_cursor(self, source: str) -> str | None:
+        row = self.conn.execute("SELECT cursor_value FROM sync_state WHERE source = ?", (source,)).fetchone()
+        return str(row["cursor_value"]) if row else None
+
+    def set_sync_cursor(self, source: str, cursor_value: str) -> None:
+        with self.conn:
+            self.conn.execute(
+                """
+                INSERT INTO sync_state (source, cursor_value, updated_at)
+                VALUES (?, ?, ?)
+                ON CONFLICT(source) DO UPDATE SET cursor_value=excluded.cursor_value, updated_at=excluded.updated_at
+                """,
+                (source, cursor_value, _now()),
+            )
 
     def enqueue(
         self,
@@ -125,12 +161,12 @@ class LivingLabQueue:
             return {"ok": True, "processed": 0, "reason": "queue_empty"}
         row = items[0]
         eid = row["event_id"]
-        attempts = int(row["attempts"]) + 1
+        prev_attempts = int(row["attempts"])
         now = _now()
         with self.conn:
             self.conn.execute(
                 "UPDATE events SET status='processing', attempts=?, updated_at=? WHERE event_id=?",
-                (attempts, now, eid),
+                (prev_attempts + 1, now, eid),
             )
         try:
             payload = json.loads(row["payload_json"])
@@ -143,16 +179,17 @@ class LivingLabQueue:
                 self._audit(eid, "process_completed", True, res)
             return {"ok": True, "processed": 1, "event_id": eid, "result": res}
         except defer_exceptions as exc:
-            new_status = "deferred_qwen_offline" if attempts < int(row["max_attempts"]) else "dead_letter"
+            # Temporary Qwen unavailability MUST NOT exhaust retry budget
             with self.conn:
                 self.conn.execute(
-                    "UPDATE events SET status=?, last_error=?, updated_at=? WHERE event_id=?",
-                    (new_status, str(exc)[:400], _now(), eid),
+                    "UPDATE events SET status='deferred_qwen_offline', attempts=?, last_error=?, updated_at=? WHERE event_id=?",
+                    (prev_attempts, str(exc)[:400], _now(), eid),
                 )
-                self._audit(eid, "process_deferred", False, {"error": str(exc)[:400], "status": new_status})
-            return {"ok": False, "processed": 0, "event_id": eid, "status": new_status, "error": str(exc)}
+                self._audit(eid, "process_deferred", False, {"error": str(exc)[:400], "status": "deferred_qwen_offline"})
+            return {"ok": False, "processed": 0, "event_id": eid, "status": "deferred_qwen_offline", "error": str(exc)}
         except Exception as exc:
-            new_status = "pending" if attempts < int(row["max_attempts"]) else "dead_letter"
+            new_attempts = prev_attempts + 1
+            new_status = "pending" if new_attempts < int(row["max_attempts"]) else "dead_letter"
             with self.conn:
                 self.conn.execute(
                     "UPDATE events SET status=?, last_error=?, updated_at=? WHERE event_id=?",
@@ -160,6 +197,10 @@ class LivingLabQueue:
                 )
                 self._audit(eid, "process_failed", False, {"error": str(exc)[:400], "status": new_status})
             return {"ok": False, "processed": 0, "event_id": eid, "status": new_status, "error": str(exc)}
+
+    def get_published_page(self, slug: str) -> dict[str, Any] | None:
+        row = self.conn.execute("SELECT * FROM published_pages WHERE slug = ?", (slug,)).fetchone()
+        return dict(row) if row else None
 
     def upsert_published_page(
         self,

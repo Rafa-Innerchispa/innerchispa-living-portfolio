@@ -1,11 +1,11 @@
 [Unit]
-Description=InnerChispa Living Lab Local Static Staging (:4321)
+Description=InnerChispa Living Lab Static Staging (Tailscale/LAN :4321)
 After=network-online.target
 
 [Service]
 Type=simple
 WorkingDirectory=/home/rlopez/projects/innerchispa-living-portfolio/var/staging/current
-ExecStart=/usr/bin/python3 -m http.server 4321 --bind 127.0.0.1
+ExecStart=/usr/bin/python3 -m http.server 4321 --bind 0.0.0.0
 Restart=always
 RestartSec=3
 
