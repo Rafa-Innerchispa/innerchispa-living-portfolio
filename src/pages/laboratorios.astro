@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import LabCard from '../components/LabCard.astro';
+import ProjectFamilyGrid from '../components/ProjectFamilyGrid.astro';
+import snapshot from '../data/live_labs_snapshot.json';
+import pages from '../data/living_lab_pages.json';
+import inventory from '../data/living_lab_inventory.json';
+---
+<Base title="InnerChispa Living Lab — Autonomous Scientific Portfolio">
+  <main class="living-lab-shell">
+    <header class="hero">
+      <p class="eyebrow">INNERCHISPA LABS · AUTONOMOUS PORTFOLIO V2</p>
+      <h1>Living Lab &amp; Scientific Observatories</h1>
+      <p class="subtitle">
+        {inventory.total_github_repos} repositories organized into {inventory.family_count} canonical families.
+        Updated deterministically with on-demand Qwen AMD bilingual synthesis.
+      </p>
+    </header>
+
+    <section class="labs-section">
+      <h2>Live Observatories &amp; Studios</h2>
+      <div class="labs-grid">
+        {snapshot.labs.map((lab) => (
+          <LabCard
+            name={lab.name}
+            status={lab.status}
+            publicUrl={lab.public_url}
+            meta={lab.total_ticks_executed ? `${lab.total_worlds_configured} worlds · ${lab.total_ticks_executed.toLocaleString()} ticks` : (lab.source_sha ? `SHA ${lab.source_sha} · Bedrock ${lab.bedrock_mode}` : 'Private SSO Studio')}
+          />
+        ))}
+      </div>
+    </section>
+
+    <section class="families-section">
+      <h2>Canonical Project Families ({pages.length})</h2>
+      <ProjectFamilyGrid pages={pages} />
+    </section>
+  </main>
+</Base>
+
+<style>
+  .living-lab-shell {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+    color: #e2e8f0;
+  }
+  .eyebrow {
+    color: #22d3ee;
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.4rem;
+  }
+  h1 {
+    margin: 0 0 0.75rem;
+    font-size: 2.1rem;
+    color: #f8fafc;
+  }
+  .subtitle {
+    color: #94a3b8;
+    max-width: 720px;
+  }
+  .labs-section, .families-section {
+    margin-top: 2.5rem;
+  }
+  .labs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+</style>

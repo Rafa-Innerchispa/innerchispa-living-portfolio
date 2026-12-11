@@ -1,0 +1,8 @@
+[Unit]
+Description=InnerChispa Living Lab Nightly Reconciliation, Qwen Synthesis & Atomic Build
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/rlopez/projects/innerchispa-living-portfolio
+Environment=PYTHONPATH=/home/rlopez/projects/innerchispa-living-portfolio/automation
+ExecStart=/usr/bin/python3 /home/rlopez/projects/innerchispa-living-portfolio/automation/run_pipeline.py

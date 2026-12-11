@@ -1,0 +1,28 @@
+{
+  "collected_at_utc": "2026-12-11T20:47:10.775153+00:00",
+  "labs": [
+    {
+      "id": "inneros-evolution",
+      "name": "InnerOS Evolution",
+      "public_url": "https://evolution.creatorcore.ai/",
+      "status": "offline",
+      "source_sha": "unknown",
+      "bedrock_mode": "STATIC"
+    },
+    {
+      "id": "innerspark-artificial-life-lab",
+      "name": "InnerSpark Artificial Life Lab",
+      "public_url": "https://lab.innerchispa.us/labs/artificial-life",
+      "status": "online",
+      "total_worlds_configured": 12,
+      "total_ticks_executed": 1425493,
+      "active_worlds": []
+    },
+    {
+      "id": "creatorcore-studio",
+      "name": "CreatorCore Production Studio",
+      "public_url": "https://studio-privado.creatorcore.ai/",
+      "status": "online_private_sso"
+    }
+  ]
+}

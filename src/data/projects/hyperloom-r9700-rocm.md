@@ -2,7 +2,7 @@
 brand: InnerChispa
 category: Autonomous Operations
 content_id: hyperloom-r9700-rocm
-demo_url: http://192.168.1.5:11435
+demo_url: https://lab.innerchispa.us
 github_url: https://github.com/Rafa-Innerchispa/hyperloom-r9700-experimental
 maturity: Research & Prototype
 provenance:

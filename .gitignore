@@ -5,3 +5,6 @@ dist/
 npm-debug.log*
 backups/
 *.bak_*
+var/
+__pycache__/
+*.pyc

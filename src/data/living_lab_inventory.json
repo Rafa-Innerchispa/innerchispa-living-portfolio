@@ -1,0 +1,861 @@
+{
+  "generated_at": "2026-12-11T20:44:31.893472+00:00",
+  "total_github_repos": 83,
+  "family_count": 12,
+  "families": {
+    "creatorcore-studio": [
+      {
+        "name": "inneros-local-studio",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-local-studio",
+        "archived": false,
+        "updated_at": "2026-12-02T16:53:55Z",
+        "pushed_at": "2026-12-10T01:57:21Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "InnerOS Local Studio: diseño, desarrollo web y producción audiovisual con infraestructura local."
+      }
+    ],
+    "hackathons-and-labs": [
+      {
+        "name": "Rafa-Innerchispa",
+        "url": "https://github.com/Rafa-Innerchispa/Rafa-Innerchispa",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:44Z",
+        "pushed_at": "2026-09-23T05:35:12Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Rafael Lopez / InnerChispa: InnerOS, sovereign local-first agentic infrastructure, operational AI products, and applied R&D."
+      },
+      {
+        "name": "inneros-engineering-journal",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-engineering-journal",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:41Z",
+        "pushed_at": "2026-09-22T19:26:23Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Public engineering record of InnerOS architecture, failures, experiments, measurements, and lessons learned."
+      },
+      {
+        "name": "inneros-fieldops-agents-for-humans",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-fieldops-agents-for-humans",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:31Z",
+        "pushed_at": "2026-09-22T19:26:05Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "AWS hackathon validation of governed physical-world workflows with approval, execution, verification, and evidence receipts."
+      },
+      {
+        "name": "inneros-amd-act-iii",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-amd-act-iii",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:28Z",
+        "pushed_at": "2026-10-19T05:39:48Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "AMD/ROCm R&D track for sovereign local inference, capability routing, execution evidence, and replay in InnerOS."
+      },
+      {
+        "name": "inneros-executable-world-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-executable-world-2026",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:25Z",
+        "pushed_at": "2026-09-22T19:25:56Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Executable World validation of provider-agnostic InnerOS execution, permits, approvals, evidence, and optional adapters."
+      },
+      {
+        "name": "innerspark-workforce-ai",
+        "url": "https://github.com/Rafa-Innerchispa/innerspark-workforce-ai",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:20Z",
+        "pushed_at": "2026-09-22T19:25:52Z",
+        "latest_release": null,
+        "language": "TypeScript",
+        "description": "Workforce operations product for attendance, incidents, reporting, and deterministic pre-payroll automation."
+      },
+      {
+        "name": "ghostbridge-kiroween-2026",
+        "url": "https://github.com/Rafa-Innerchispa/ghostbridge-kiroween-2026",
+        "archived": false,
+        "updated_at": "2026-12-03T21:37:29Z",
+        "pushed_at": "2026-12-04T04:43:52Z",
+        "latest_release": null,
+        "language": "JavaScript",
+        "description": "Local-first synthetic building signal lab: explainable incidents and verifiable evidence. Kiroween 2026."
+      },
+      {
+        "name": "30x-agentic-finance-guardian",
+        "url": "https://github.com/Rafa-Innerchispa/30x-agentic-finance-guardian",
+        "archived": false,
+        "updated_at": "2026-11-28T22:59:36Z",
+        "pushed_at": "2026-11-29T06:16:19Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Agentic Finance Guardian — Belo Challenge (30X Makers Hackathon 2026)"
+      },
+      {
+        "name": "inneros-amd-ai-league-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-amd-ai-league-2026",
+        "archived": false,
+        "updated_at": "2026-11-09T22:02:35Z",
+        "pushed_at": "2026-11-09T22:04:31Z",
+        "latest_release": null,
+        "language": null,
+        "description": "InnerOS on AMD: Governed Agentic Intelligence — Canonical umbrella repo for AMD AI League 2026"
+      },
+      {
+        "name": "inneros-vultr-agent-rush",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-vultr-agent-rush",
+        "archived": false,
+        "updated_at": "2026-11-08T22:42:39Z",
+        "pushed_at": "2026-11-08T22:44:00Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": ""
+      },
+      {
+        "name": "inneros-flip-the-switch-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-flip-the-switch-2026",
+        "archived": false,
+        "updated_at": "2026-11-07T18:30:16Z",
+        "pushed_at": "2026-11-07T18:30:11Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": ""
+      },
+      {
+        "name": "inneros-meta-guardian-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-meta-guardian-2026",
+        "archived": false,
+        "updated_at": "2026-11-04T23:36:18Z",
+        "pushed_at": "2026-11-04T23:37:15Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "InnerOS Autonomous Infrastructure Guardian | Meta Global AI Developer Hackathon 2026"
+      },
+      {
+        "name": "amd-academy-mc4-web-retrieval",
+        "url": "https://github.com/Rafa-Innerchispa/amd-academy-mc4-web-retrieval",
+        "archived": false,
+        "updated_at": "2026-10-26T19:41:11Z",
+        "pushed_at": "2026-10-26T19:41:05Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": ""
+      },
+      {
+        "name": "innerops-service-ops",
+        "url": "https://github.com/Rafa-Innerchispa/innerops-service-ops",
+        "archived": false,
+        "updated_at": "2026-10-23T02:59:28Z",
+        "pushed_at": "2026-10-23T02:59:23Z",
+        "latest_release": null,
+        "language": "JavaScript",
+        "description": "Commercial Service Operations product shell for InnerOps. Reuses InnerOS/ARIA, QuoteOps, Workforce and Forensic Replay contracts; measures Human Time Returned and decision evidence."
+      },
+      {
+        "name": "amd-academy-mc3-rag",
+        "url": "https://github.com/Rafa-Innerchispa/amd-academy-mc3-rag",
+        "archived": false,
+        "updated_at": "2026-10-13T18:04:06Z",
+        "pushed_at": "2026-10-19T15:50:10Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "AMD AI Academy Mini Challenge 3 — grounded multimodal RAG on ROCm with exact citations, fail-closed answers and HyperLoom evidence."
+      },
+      {
+        "name": "infralens-ocr-amd",
+        "url": "https://github.com/Rafa-Innerchispa/infralens-ocr-amd",
+        "archived": false,
+        "updated_at": "2026-10-07T13:54:30Z",
+        "pushed_at": "2026-10-19T15:50:09Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "AMD ROCm OCR pipeline that turns infrastructure photos into structured Asset Passports."
+      },
+      {
+        "name": "infralens-ocr",
+        "url": "https://github.com/Rafa-Innerchispa/infralens-ocr",
+        "archived": false,
+        "updated_at": "2026-09-26T11:55:19Z",
+        "pushed_at": "2026-09-26T11:55:15Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "InfraLens OCR - AMD ROCm OCR to structured infrastructure Asset Passports for AMD AI Academy Mini Challenge 2"
+      },
+      {
+        "name": "configurar-laptop-nueva",
+        "url": "https://github.com/Rafa-Innerchispa/configurar-laptop-nueva",
+        "archived": false,
+        "updated_at": "2026-09-13T20:42:00Z",
+        "pushed_at": "2026-09-13T20:41:57Z",
+        "latest_release": null,
+        "language": "PowerShell",
+        "description": ""
+      },
+      {
+        "name": "pcdoctor-brand-assets",
+        "url": "https://github.com/Rafa-Innerchispa/pcdoctor-brand-assets",
+        "archived": false,
+        "updated_at": "2026-09-11T04:47:06Z",
+        "pushed_at": "2026-10-26T19:14:50Z",
+        "latest_release": null,
+        "language": null,
+        "description": ""
+      },
+      {
+        "name": "inneros-alpha-alpaca",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alpha-alpaca",
+        "archived": false,
+        "updated_at": "2026-09-04T14:50:28Z",
+        "pushed_at": "2026-09-04T14:47:12Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "InnerOS Alpha - governed multi-agent paper options trading agent for Alpaca AI Trading Agents Hackathon"
+      },
+      {
+        "name": "inneros-dmx-engine",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-dmx-engine",
+        "archived": false,
+        "updated_at": "2026-09-03T17:46:19Z",
+        "pushed_at": "2026-11-29T21:20:54Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": ""
+      },
+      {
+        "name": "cozmo-alive",
+        "url": "https://github.com/Rafa-Innerchispa/cozmo-alive",
+        "archived": false,
+        "updated_at": "2026-08-31T18:42:41Z",
+        "pushed_at": "2026-08-31T18:30:26Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Always-on daytime Cozmo companion project: direct Wi-Fi control, random low-energy behaviors, speech, reminders, Ralphi IA integration, schedule 08:00-23:00, safe stop command."
+      },
+      {
+        "name": "innerspark-payroll-ai",
+        "url": "https://github.com/Rafa-Innerchispa/innerspark-payroll-ai",
+        "archived": false,
+        "updated_at": "2026-08-26T16:42:16Z",
+        "pushed_at": "2026-08-26T16:41:39Z",
+        "latest_release": null,
+        "language": "TypeScript",
+        "description": "Configurable auditable payroll engine and payroll operations product extracted from Workforce advanced payroll work"
+      },
+      {
+        "name": "femar-mvp-core",
+        "url": "https://github.com/Rafa-Innerchispa/femar-mvp-core",
+        "archived": false,
+        "updated_at": "2026-08-05T04:25:22Z",
+        "pushed_at": "2026-08-05T04:25:18Z",
+        "latest_release": null,
+        "language": "TypeScript",
+        "description": ""
+      },
+      {
+        "name": "pcdoctor-ai-xprize",
+        "url": "https://github.com/Rafa-Innerchispa/pcdoctor-ai-xprize",
+        "archived": false,
+        "updated_at": "2026-07-31T01:59:52Z",
+        "pushed_at": "2026-07-31T20:53:11Z",
+        "latest_release": null,
+        "language": "TypeScript",
+        "description": ""
+      },
+      {
+        "name": "inneros-hackathon-ui",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-hackathon-ui",
+        "archived": false,
+        "updated_at": "2026-07-12T21:08:02Z",
+        "pushed_at": "2026-07-12T21:07:51Z",
+        "latest_release": null,
+        "language": "TypeScript",
+        "description": ""
+      },
+      {
+        "name": "chutes-deposit-agent",
+        "url": "https://github.com/Rafa-Innerchispa/chutes-deposit-agent",
+        "archived": false,
+        "updated_at": "2026-07-12T21:07:49Z",
+        "pushed_at": "2026-07-12T21:07:45Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Chutes Hack Malaysia 2026 — Sovereign Deposit Agent (FastAPI, Chutes LLM, MongoDB, WhatsApp HITL)"
+      },
+      {
+        "name": "cozmo",
+        "url": "https://github.com/Rafa-Innerchispa/cozmo",
+        "archived": false,
+        "updated_at": "2026-02-06T03:48:17Z",
+        "pushed_at": "2026-02-06T03:48:17Z",
+        "latest_release": null,
+        "language": null,
+        "description": ""
+      }
+    ],
+    "hyperloom-r9700": [
+      {
+        "name": "hyperloom-r9700-evidence-reader",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-evidence-reader",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:26Z",
+        "pushed_at": "2026-09-04T21:15:18Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 probe: evidence-reader validation for auditable AMD/local executions. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-live-runner",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-live-runner",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:22Z",
+        "pushed_at": "2026-09-04T21:11:12Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 experiment: live runner validation for local AMD workloads and evidence capture. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-anthropic-bridge",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-anthropic-bridge",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:19Z",
+        "pushed_at": "2026-09-04T22:47:44Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 experiment: provider bridge validation against the local AMD execution fabric. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-autonomous-loop",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-autonomous-loop",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:16Z",
+        "pushed_at": "2026-09-04T23:19:59Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 experiment: bounded autonomous-loop validation with evidence and failure boundaries. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-agent-smoke",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-agent-smoke",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:13Z",
+        "pushed_at": "2026-09-04T22:56:17Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 probe: minimal agent execution smoke test on the AMD/local runtime. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-json-agent-smoke",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-json-agent-smoke",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:10Z",
+        "pushed_at": "2026-09-04T22:57:49Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 probe: JSON agent-output smoke test for deterministic local-agent integration. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-tool-probe",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-tool-probe",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:06Z",
+        "pushed_at": "2026-09-04T22:57:02Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 probe: isolated tool-contract validation for the InnerOS AMD research line. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-bridge-smoke",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-bridge-smoke",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:03Z",
+        "pushed_at": "2026-09-04T22:49:12Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 probe: bounded bridge smoke test for the AMD/local execution fabric. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-live-ab",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-live-ab",
+        "archived": false,
+        "updated_at": "2026-12-11T17:14:00Z",
+        "pushed_at": "2026-09-04T21:16:15Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 experiment: live A/B validation path for AMD local inference. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-container-baseline",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-container-baseline",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:57Z",
+        "pushed_at": "2026-09-04T21:13:52Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 experiment: minimal container/runtime baseline for reproducible AMD/ROCm validation. Not a standalone product."
+      },
+      {
+        "name": "hyperloom-r9700-experimental",
+        "url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-experimental",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:54Z",
+        "pushed_at": "2026-10-23T08:29:47Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "HyperLoom R9700 R&D hub for reproducible AMD/ROCm agentic-infrastructure experiments with explicit evidence and truth boundaries."
+      }
+    ],
+    "innerchispa-living-lab": [
+      {
+        "name": "creatorcore-website",
+        "url": "https://github.com/Rafa-Innerchispa/creatorcore-website",
+        "archived": false,
+        "updated_at": "2026-11-14T03:26:46Z",
+        "pushed_at": "2026-12-01T04:17:19Z",
+        "latest_release": null,
+        "language": "HTML",
+        "description": "CreatorCore public website and Web Intelligence commercial frontend"
+      },
+      {
+        "name": "innerchispa-living-portfolio",
+        "url": "https://github.com/Rafa-Innerchispa/innerchispa-living-portfolio",
+        "archived": false,
+        "updated_at": "2026-10-21T18:48:00Z",
+        "pushed_at": "2026-12-11T20:34:07Z",
+        "latest_release": null,
+        "language": "HTML",
+        "description": "InnerChispa & InnerSpark Live Systems Lab: sovereign multi-agent portfolio, hackathons, and operational AI architecture"
+      },
+      {
+        "name": "innerchispa-linkedin-privacy",
+        "url": "https://github.com/Rafa-Innerchispa/innerchispa-linkedin-privacy",
+        "archived": false,
+        "updated_at": "2026-07-01T04:14:03Z",
+        "pushed_at": "2026-07-01T04:13:58Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Privacy policy — InnerChispa LinkedIn automation"
+      }
+    ],
+    "inneros-buildings-access-one": [
+      {
+        "name": "inneros-buildings-access-one",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-buildings-access-one",
+        "archived": false,
+        "updated_at": "2026-12-06T14:08:02Z",
+        "pushed_at": "2026-12-11T00:31:26Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "InnerOS Buildings — Access One Local + Cloud, Edge Gateway and governed building operations"
+      },
+      {
+        "name": "bellini-i-ii",
+        "url": "https://github.com/Rafa-Innerchispa/bellini-i-ii",
+        "archived": false,
+        "updated_at": "2026-10-07T04:18:23Z",
+        "pushed_at": "2026-10-14T15:52:00Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Private canonical building-ops project for Torres Bellini I-II: network topology, inventory, diagnostics, incidents, runbooks and InnerOS integration."
+      }
+    ],
+    "inneros-core-platform": [
+      {
+        "name": "ralphiia-founderos-openai",
+        "url": "https://github.com/Rafa-Innerchispa/ralphiia-founderos-openai",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:47Z",
+        "pushed_at": "2026-09-23T05:36:53Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "FounderOS: an InnerOS operational layer connecting conversation, memory, infrastructure, software delivery and business workflows from anywhere."
+      },
+      {
+        "name": "innerops-agentic-platform",
+        "url": "https://github.com/Rafa-Innerchispa/innerops-agentic-platform",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:07Z",
+        "pushed_at": "2026-12-11T20:29:52Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Core InnerOS platform for governed multi-agent coordination, local/cloud routing, bounded execution, recovery, and evidence."
+      },
+      {
+        "name": "ralphiia-ecosystem-core",
+        "url": "https://github.com/Rafa-Innerchispa/ralphiia-ecosystem-core",
+        "archived": false,
+        "updated_at": "2026-11-30T04:36:15Z",
+        "pushed_at": "2026-12-01T02:19:30Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Private canonical ecosystem core for Ralphi IA memory, process, contracts, runbooks, and sanitized baselines"
+      },
+      {
+        "name": "innerspark-swarm-os-cursor-local",
+        "url": "https://github.com/Rafa-Innerchispa/innerspark-swarm-os-cursor-local",
+        "archived": false,
+        "updated_at": "2026-09-29T03:24:28Z",
+        "pushed_at": "2026-09-29T03:24:24Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": ""
+      },
+      {
+        "name": "inneros-a2a-gateway",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-a2a-gateway",
+        "archived": false,
+        "updated_at": "2026-08-27T00:39:00Z",
+        "pushed_at": "2026-08-27T00:38:08Z",
+        "latest_release": null,
+        "language": null,
+        "description": "A2A v1 gateway/adapters for InnerOS Local Agent Fabric"
+      },
+      {
+        "name": "ralfi-ia-platform",
+        "url": "https://github.com/Rafa-Innerchispa/ralfi-ia-platform",
+        "archived": false,
+        "updated_at": "2026-08-05T16:38:18Z",
+        "pushed_at": "2026-08-05T16:37:09Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Ralfi IA Platform — multi-empresa, companies/modules, entidades canónicas"
+      },
+      {
+        "name": "ralphiia-liveops-intelligence",
+        "url": "https://github.com/Rafa-Innerchispa/ralphiia-liveops-intelligence",
+        "archived": false,
+        "updated_at": "2026-07-25T02:36:57Z",
+        "pushed_at": "2026-07-25T02:36:53Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Ask your infrastructure. Get evidence, not guesses. You.com hackathon Multi-Agent LiveOps."
+      },
+      {
+        "name": "sovereign-multi-agent-devos",
+        "url": "https://github.com/Rafa-Innerchispa/sovereign-multi-agent-devos",
+        "archived": false,
+        "updated_at": "2026-07-20T20:58:56Z",
+        "pushed_at": "2026-12-04T05:32:57Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": ""
+      },
+      {
+        "name": "amd-ralfiia-hybrid-ops-copilot",
+        "url": "https://github.com/Rafa-Innerchispa/amd-ralfiia-hybrid-ops-copilot",
+        "archived": false,
+        "updated_at": "2026-07-08T15:24:12Z",
+        "pushed_at": "2026-09-04T21:18:52Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "RalfIIA Hybrid Ops Copilot — AMD Developer Hackathon ACT II (Track 3 A2A + hybrid router)"
+      },
+      {
+        "name": "Swarm-OS",
+        "url": "https://github.com/Rafa-Innerchispa/Swarm-OS",
+        "archived": false,
+        "updated_at": "2026-06-09T05:51:00Z",
+        "pushed_at": "2026-10-07T20:41:58Z",
+        "latest_release": null,
+        "language": "TypeScript",
+        "description": "\"Development workspace for InnerOS Swarm, an advanced multi-agent ecosystem orchestrated via Google AI Studio API and local infrastructure. Integrates real-time toggle architectures (Local/Cloud), custom MCP servers, and automated pipelines.\""
+      }
+    ],
+    "inneros-evolution-msp": [
+      {
+        "name": "inneros-autonomous-msp",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-autonomous-msp",
+        "archived": false,
+        "updated_at": "2026-11-25T01:06:46Z",
+        "pushed_at": "2026-12-11T18:51:28Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "AWS MSP AI Hackathon 2026 — InnerOS Autonomous MSP | Sovereign AI Operations for Managed Service Providers"
+      }
+    ],
+    "inneros-governance-ops": [
+      {
+        "name": "aegis-forkguard",
+        "url": "https://github.com/Rafa-Innerchispa/aegis-forkguard",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:51Z",
+        "pushed_at": "2026-09-23T05:36:58Z",
+        "latest_release": null,
+        "language": "Jac",
+        "description": "AEGIS ForkGuard: counterfactual pre-execution firewall for autonomous agents, evaluating safer futures before irreversible action."
+      },
+      {
+        "name": "inneros-forensic-replay",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-forensic-replay",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:38Z",
+        "pushed_at": "2026-09-22T19:26:20Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Forensic evidence, deterministic replay, and counterfactual analysis for governed AI agents and operational decisions."
+      },
+      {
+        "name": "inneros-webmcp",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-webmcp",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:35Z",
+        "pushed_at": "2026-12-04T05:32:52Z",
+        "latest_release": null,
+        "language": "JavaScript",
+        "description": "Public-safe browser control surface for InnerOS local AI, project workspaces, execution lanes, evidence, and bounded physical control."
+      },
+      {
+        "name": "inneros-uipath-service-incident-resolution",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-uipath-service-incident-resolution",
+        "archived": false,
+        "updated_at": "2026-11-30T04:05:55Z",
+        "pushed_at": "2026-11-30T04:08:47Z",
+        "latest_release": "v2.0.0",
+        "language": "HTML",
+        "description": ""
+      },
+      {
+        "name": "gitlab-contributorops-agent",
+        "url": "https://github.com/Rafa-Innerchispa/gitlab-contributorops-agent",
+        "archived": false,
+        "updated_at": "2026-11-09T22:13:57Z",
+        "pushed_at": "2026-11-09T22:13:52Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Local-first autonomous ContributorOps agent for GitLab email feedback, safe fixes, verification, and persistent execution."
+      },
+      {
+        "name": "uipath-copilot",
+        "url": "https://github.com/Rafa-Innerchispa/uipath-copilot",
+        "archived": false,
+        "updated_at": "2026-07-10T00:00:09Z",
+        "pushed_at": "2026-07-10T00:00:03Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "UiPath AgentHack 2026 Track 1 — Maestro Case copilot PC Doctor (real MongoDB, Ollama, WhatsApp)"
+      },
+      {
+        "name": "VigilOS_Cursor---Antigravity",
+        "url": "https://github.com/Rafa-Innerchispa/VigilOS_Cursor---Antigravity",
+        "archived": false,
+        "updated_at": "2026-05-30T06:17:33Z",
+        "pushed_at": "2026-05-30T06:17:29Z",
+        "latest_release": null,
+        "language": "TypeScript",
+        "description": "VigilOS — Hybrid cloud deployment repository engineered via AntiGravity. Leverages Google’s Agentic workflows to orchestrate, sync, and deploy the automated security ecosystem. Manages edge-to-cloud pipelines, production environments (FastAPI + Supabase), secure network routing, and continuous integration of the remote security gateway."
+      },
+      {
+        "name": "VigilOS_Cursor",
+        "url": "https://github.com/Rafa-Innerchispa/VigilOS_Cursor",
+        "archived": false,
+        "updated_at": "2026-05-30T05:56:48Z",
+        "pushed_at": "2026-06-07T04:09:15Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "VigilOS — Core multi-agent remote security gateway engineered in Cursor. Bridges physical checkpoint hardware with cloud networks. Features real-time edge streaming, multi-vector processing via AI/ML API (Gemini & Claude), secure Cloudflare Tunnels, and automated enterprise logging powered by asynchronous Triggerware database polling."
+      }
+    ],
+    "inneros-personal-brain": [
+      {
+        "name": "inneros-personal-brain",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-personal-brain",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:11Z",
+        "pushed_at": "2026-12-02T01:22:31Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "InnerOS cognitive and memory layer: sovereign long-term context, live perception, governed reasoning, and cross-agent memory."
+      },
+      {
+        "name": "30x-enterprise-second-brain-2026",
+        "url": "https://github.com/Rafa-Innerchispa/30x-enterprise-second-brain-2026",
+        "archived": false,
+        "updated_at": "2026-11-29T16:38:33Z",
+        "pushed_at": "2026-11-29T17:03:11Z",
+        "latest_release": null,
+        "language": "HTML",
+        "description": "Enterprise Second Brain — Mycelium Challenge (30X Makers Hackathon 2026)"
+      },
+      {
+        "name": "inneros-personal-brain-battle-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-personal-brain-battle-2026",
+        "archived": false,
+        "updated_at": "2026-09-22T05:06:23Z",
+        "pushed_at": "2026-09-22T05:06:20Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Frozen Battle of the Personal Brains 2026 submission snapshot for InnerOS Personal Brain."
+      }
+    ],
+    "inneros-voice-alexa": [
+      {
+        "name": "inneros-alexa-amd-draftfdd",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draftfdd",
+        "archived": false,
+        "updated_at": "2026-10-18T01:35:45Z",
+        "pushed_at": "2026-10-18T01:35:41Z",
+        "latest_release": null,
+        "language": "HTML",
+        "description": "Alexa→InnerOS→AMD: a 1 page AMD hackathon status dashboard"
+      },
+      {
+        "name": "inneros-alexa-amd-draft581",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draft581",
+        "archived": false,
+        "updated_at": "2026-10-17T20:20:38Z",
+        "pushed_at": "2026-10-19T05:11:30Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Alexa→InnerOS→AMD: 1 demo hackathon AMD"
+      },
+      {
+        "name": "inneros-alexa-amd-draft033",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draft033",
+        "archived": false,
+        "updated_at": "2026-10-17T04:55:06Z",
+        "pushed_at": "2026-10-17T04:55:02Z",
+        "latest_release": null,
+        "language": "Shell",
+        "description": "Alexa→InnerOS→AMD: 1 demo de verificación para el hackathon"
+      },
+      {
+        "name": "inneros-alexa-amd-draftd3d",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draftd3d",
+        "archived": false,
+        "updated_at": "2026-10-17T04:25:56Z",
+        "pushed_at": "2026-10-17T04:25:56Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Alexa→InnerOS→AMD: 1 demo de verificación para el hackathon"
+      },
+      {
+        "name": "inneros-alexa-amd-draftc6b",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draftc6b",
+        "archived": false,
+        "updated_at": "2026-10-17T00:01:43Z",
+        "pushed_at": "2026-10-17T00:01:43Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Alexa→InnerOS→AMD: 1 demo hackathon AMD"
+      },
+      {
+        "name": "inneros-alexa-amd-draft600",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draft600",
+        "archived": false,
+        "updated_at": "2026-10-16T23:54:19Z",
+        "pushed_at": "2026-10-16T23:54:19Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Alexa→InnerOS→AMD: 1 demo hackathon AMD"
+      },
+      {
+        "name": "inneros-alexa-amd-draftb2b",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draftb2b",
+        "archived": false,
+        "updated_at": "2026-10-16T23:47:57Z",
+        "pushed_at": "2026-10-16T23:47:54Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Alexa→InnerOS→AMD: 1 demo hackathon AMD"
+      },
+      {
+        "name": "inneros-alexa-amd-draftd0f",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draftd0f",
+        "archived": false,
+        "updated_at": "2026-10-16T23:27:49Z",
+        "pushed_at": "2026-10-19T16:23:29Z",
+        "latest_release": null,
+        "language": null,
+        "description": "Alexa→InnerOS→AMD: un script mínimo que muestre latencia AMD para el hackathon"
+      },
+      {
+        "name": "inneros-alexa-owner-mcp",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-alexa-owner-mcp",
+        "archived": false,
+        "updated_at": "2026-09-26T23:15:50Z",
+        "pushed_at": "2026-10-30T03:23:27Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Read-only Alexa+ MCP projection for InnerOS owner context, memory, projects and home status"
+      }
+    ],
+    "inneros-voiceops": [
+      {
+        "name": "inneros-voiceops-assemblyai",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-voiceops-assemblyai",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:17Z",
+        "pushed_at": "2026-10-01T16:37:41Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "AssemblyAI validation of InnerOS VoiceOps: realtime speech as an interface to governed execution, approval, and evidence."
+      },
+      {
+        "name": "inneros-voiceops",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-voiceops",
+        "archived": false,
+        "updated_at": "2026-10-30T16:28:13Z",
+        "pushed_at": "2026-11-28T23:02:40Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Reusable InnerOS VoiceOps product core: governed voice/telephony integrations, Grandstream UCM adapters, policy, permits, audit and reusable runtime components. Hackathon-specific submission remains separate in inneros-voiceops-assemblyai."
+      },
+      {
+        "name": "inneros-voiceops-one-day-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-voiceops-one-day-2026",
+        "archived": false,
+        "updated_at": "2026-09-18T17:56:45Z",
+        "pushed_at": "2026-09-19T17:05:18Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "InnerOS VoiceOps: governed voice execution for real-world operations — Boson AI + InsForge One-Day Hackathon 2026"
+      }
+    ],
+    "physical-guardian-ai": [
+      {
+        "name": "inneros-physical-guardian-ai-infra-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-physical-guardian-ai-infra-2026",
+        "archived": false,
+        "updated_at": "2026-12-11T17:13:14Z",
+        "pushed_at": "2026-10-26T18:46:03Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "AI Infra Summit validation of InnerOS Physical Guardian: perception, policy, approval, action, verification, and evidence."
+      },
+      {
+        "name": "inneros-ambient-guardian-amazon-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-ambient-guardian-amazon-2026",
+        "archived": false,
+        "updated_at": "2026-11-12T09:00:27Z",
+        "pushed_at": "2026-11-30T14:01:18Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "InnerOS Ambient Guardian: Alexa+ MCP orchestration with Ring, local AI, IoT actions, verification and evidence for Amazon Build, Ship, Shape 2026."
+      },
+      {
+        "name": "inneros-nebius-nvidia-physical-ai-2026",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-nebius-nvidia-physical-ai-2026",
+        "archived": false,
+        "updated_at": "2026-10-30T16:46:52Z",
+        "pushed_at": "2026-10-30T16:48:16Z",
+        "latest_release": "guardian-verified-20261030",
+        "language": "Python",
+        "description": "Sanitized local-authority physical AI demo for Nebius x NVIDIA"
+      },
+      {
+        "name": "inneros-physical-guardian",
+        "url": "https://github.com/Rafa-Innerchispa/inneros-physical-guardian",
+        "archived": false,
+        "updated_at": "2026-09-29T02:49:58Z",
+        "pushed_at": "2026-09-29T02:49:54Z",
+        "latest_release": null,
+        "language": "Python",
+        "description": "Local-first Physical AI security platform: universal camera ingestion, anomaly reasoning, governed actions, Cozmo/physical actuators, and forensic replay. AI Infra Summit 2026 + Bellini pilot."
+      }
+    ]
+  }
+}

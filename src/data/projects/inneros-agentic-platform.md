@@ -2,7 +2,7 @@
 brand: Both
 category: Core Platform
 content_id: inneros-agentic-platform
-demo_url: http://192.168.1.4:2002
+demo_url: https://lab.innerchispa.us
 github_url: https://github.com/Rafa-Innerchispa/innerops-agentic-platform
 maturity: Active Production
 provenance:

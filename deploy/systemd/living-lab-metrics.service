@@ -1,0 +1,8 @@
+[Unit]
+Description=InnerChispa Living Lab Deterministic Metrics Refresh (Zero LLM)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/rlopez/projects/innerchispa-living-portfolio
+Environment=PYTHONPATH=/home/rlopez/projects/innerchispa-living-portfolio/automation
+ExecStart=/usr/bin/python3 /home/rlopez/projects/innerchispa-living-portfolio/automation/collect_lab_metrics.py
