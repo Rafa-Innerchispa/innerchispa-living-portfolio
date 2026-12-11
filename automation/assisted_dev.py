@@ -19,6 +19,7 @@ def main() -> None:
     parser.add_argument("--prompt", required=True)
     parser.add_argument("--project", default="living-lab")
     parser.add_argument("--escalate", action="store_true")
+    parser.add_argument("--model", default=None)
     parser.add_argument("--max-output-tokens", type=int, default=256)
     args = parser.parse_args()
 
@@ -26,6 +27,7 @@ def main() -> None:
         args.prompt,
         project=args.project,
         escalate=args.escalate,
+        openai_model=args.model,
         max_output_tokens=args.max_output_tokens,
     )
     print(json.dumps(res, indent=2, ensure_ascii=False))
