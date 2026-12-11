@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "physical-guardian-ai",
+    "content_sha256": "ce0d553267566e445c315aa321fe2a624a95a31bcb422e573dd75480c54fdff2",
+    "title_en": "Physical Guardian Ai",
+    "title_es": "Physical Guardian Ai",
+    "summary_en": "Physical Guardian AI represents a comprehensive AI infrastructure solution validated at the AI Infra Summit. It implements a robust framework encompassing perception, policy enforcement, approval mechanisms, action execution, verification protocols, and evidence generation for physical security applications.",
+    "summary_es": "Physical Guardian AI representa una solución de infraestructura de IA integral validada en el AI Infra Summit. Implementa un marco robusto que abarca percepción, aplicación de políticas, mecanismos de aprobación, ejecución de acciones, protocolos de verificación y generación de evidencia para aplicaciones de seguridad física.",
+    "family": "physical-guardian-ai",
+    "public_url": "https://github.com/Rafa-Innerchispa/inneros-physical-guardian-ai-infra-2026",
+    "updated_at": "2026-12-11T20:31:02.802976+00:00"
+  },
+  {
+    "slug": "inneros-voiceops",
+    "content_sha256": "8b874a686ba720f7bb902354802a2b7528d6d00e81e9f3472bd953539eb47cdb",
+    "title_en": "Inneros Voiceops",
+    "title_es": "Inneros Voiceops",
+    "summary_en": "InnerOS VoiceOps enables real-time speech processing as an interface for governed execution, approval workflows, and evidence collection. Built on AssemblyAI integration for reliable voice-to-text transcription and analysis.",
+    "summary_es": "InnerOS VoiceOps permite el procesamiento de voz en tiempo real como interfaz para flujos de ejecución, aprobación y recopilación de evidencia. Integrado con AssemblyAI para transcripción y análisis confiables de voz.",
+    "family": "inneros-voiceops",
+    "public_url": "https://github.com/Rafa-Innerchispa/inneros-voiceops-assemblyai",
+    "updated_at": "2026-12-11T20:31:00.202822+00:00"
+  },
+  {
+    "slug": "inneros-voice-alexa",
+    "content_sha256": "e5115de230fe59f4f5b54a730b4d20af0c611421717e2477addffb45b1bdde23",
+    "title_en": "Inneros Voice Alexa",
+    "title_es": "Inneros Voice Alexa",
+    "summary_en": "A 1-page AMD hackathon dashboard displaying real-time status metrics for Alexa-integrated InnerOS voice assistant functionality.",
+    "summary_es": "Tablero de estado en tiempo real de 1 página para la funcionalidad del asistente de voz InnerOS integrado con Alexa, desarrollado durante el hackathon de AMD.",
+    "family": "inneros-voice-alexa",
+    "public_url": "https://github.com/Rafa-Innerchispa/inneros-alexa-amd-draftfdd",
+    "updated_at": "2026-12-11T20:30:58.059882+00:00"
+  },
+  {
+    "slug": "inneros-personal-brain",
+    "content_sha256": "c896fb2ed017557636286bf7f1e6a71210e9d2281d3791ba9b51a42b3463b0db",
+    "title_en": "Inneros Personal Brain",
+    "title_es": "Cerebro Personal Inneros",
+    "summary_en": "InnerOS cognitive and memory layer providing sovereign long-term context, live perception, governed reasoning, and cross-agent memory capabilities.",
+    "summary_es": "Capa cognitiva y de memoria de InnerOS que ofrece contexto a largo plazo soberano, percepción en tiempo real, razonamiento regulado y memoria compartida entre agentes.",
+    "family": "inneros-personal-brain",
+    "public_url": "https://github.com/Rafa-Innerchispa/inneros-personal-brain",
+    "updated_at": "2026-12-11T20:30:56.376981+00:00"
+  },
+  {
+    "slug": "inneros-governance-ops",
+    "content_sha256": "269964b9342bc0f1ec6f8035fba91504964ad7ceae7a3ffc7394bd862b681a40",
+    "title_en": "Inneros Governance Ops",
+    "title_es": "Operaciones de Gobierno de Inneros",
+    "summary_en": "Inneros Governance Ops implements AEGIS ForkGuard, a counterfactual pre-execution firewall for autonomous agents that evaluates safer futures before irreversible actions.",
+    "summary_es": "Las Operaciones de Gobierno de Inneros implementan AEGIS ForkGuard, un cortafuegos pre-ejecución contracultural para agentes autónomos que evalúa futuros más seguros antes de acciones irreversibles.",
+    "family": "inneros-governance-ops",
+    "public_url": "https://github.com/Rafa-Innerchispa/aegis-forkguard",
+    "updated_at": "2026-12-11T20:30:54.557755+00:00"
+  },
+  {
+    "slug": "inneros-evolution-msp",
+    "content_sha256": "ea5d646e9215f5d582a7cd47633efabed201479c6df7b4440e75942f5a7c9513",
+    "title_en": "Inneros Evolution Msp",
+    "title_es": "Inneros Evolution Msp",
+    "summary_en": "InnerOS Evolution MSP represents a sovereign AI operations platform designed for managed service providers, enabling autonomous cloud management and AI-driven automation. This solution emerged from the AWS MSP AI Hackathon 2026, delivering enterprise-grade autonomous operations capabilities.",
+    "summary_es": "InnerOS Evolution MSP es una plataforma de operaciones de IA soberana diseñada para proveedores de servicios gestionados, que permite la gestión autónoma de nube y automatización impulsada por IA. Esta solución surgió del AWS MSP AI Hackathon 2026, brindando capacidades de operaciones autónomas de nivel empresarial.",
+    "family": "inneros-evolution-msp",
+    "public_url": "https://github.com/Rafa-Innerchispa/inneros-autonomous-msp",
+    "updated_at": "2026-12-11T20:30:52.456509+00:00"
+  },
+  {
+    "slug": "inneros-core-platform",
+    "content_sha256": "fd79dbe9c613418b99e8bb48a739d2e918eecfa283e338955fb33a8bcd96d292",
+    "title_en": "Inneros Core Platform",
+    "title_es": "Plataforma Central de Inneros",
+    "summary_en": "The Inneros Core Platform serves as the foundational operational layer of InnerOS, integrating conversation management, persistent memory systems, infrastructure orchestration, software delivery pipelines, and business workflow automation into a unified framework. It enables organizations to manage complex operations through conversational interfaces while maintaining robust data persistence and scalable infrastructure.",
+    "summary_es": "La Plataforma Central de Inneros funciona como la capa operativa fundamental de InnerOS, integrando gestión de conversaciones, sistemas de memoria persistente, orquestación de infraestructura, tuberías de entrega de software y automatización de flujos de trabajo empresarial en un marco unificado. Permite a las organizaciones gestionar operaciones complejas mediante interfaces conversacionales mientras mantienen persistencia de datos robusta y escalabilidad de infraestructura.",
+    "family": "inneros-core-platform",
+    "public_url": "https://github.com/Rafa-Innerchispa/ralphiia-founderos-openai",
+    "updated_at": "2026-12-11T20:30:49.812629+00:00"
+  },
+  {
+    "slug": "inneros-buildings-access-one",
+    "content_sha256": "d927a85a6b8882cea64eb416d24117327dcfea4de987fe82e2e4307b63dcac9f",
+    "title_en": "Inneros Buildings Access One",
+    "title_es": "Inneros Buildings Access One",
+    "summary_en": "InnerOS Buildings — Access One provides local and cloud-based edge gateway functionality for building operations management. This system enables governed building operations through integrated hardware and software solutions.",
+    "summary_es": "InnerOS Buildings — Access One ofrece funcionalidad de gateway de borde local y en la nube para la gestión de operaciones de edificios. Este sistema permite operaciones de edificios gobernados mediante soluciones de hardware y software integradas.",
+    "family": "inneros-buildings-access-one",
+    "public_url": "https://github.com/Rafa-Innerchispa/inneros-buildings-access-one",
+    "updated_at": "2026-12-11T20:30:46.596753+00:00"
+  },
+  {
+    "slug": "innerchispa-living-lab",
+    "content_sha256": "07d8a0da5466f964ddca3357caec8ee6744abf70c9837cc1eb54049bfce10f63",
+    "title_en": "Innerchispa Living Lab",
+    "title_es": "Innerchispa Living Lab",
+    "summary_en": "Innerchispa Living Lab is a research and development platform focused on web intelligence and digital innovation. It serves as both a public website for CreatorCore and a commercial frontend for Web Intelligence services.",
+    "summary_es": "Innerchispa Living Lab es una plataforma de investigación y desarrollo enfocada en inteligencia web e innovación digital. Actúa como sitio web público para CreatorCore y como frontend comercial para servicios de Web Intelligence.",
+    "family": "innerchispa-living-lab",
+    "public_url": "https://github.com/Rafa-Innerchispa/creatorcore-website",
+    "updated_at": "2026-12-11T20:30:44.546585+00:00"
+  },
+  {
+    "slug": "hyperloom-r9700",
+    "content_sha256": "3214119611166f90a3db99dc6bbbc06a456399649ee643c6a37e98ff97c14e22",
+    "title_en": "Hyperloom R9700",
+    "title_es": "Hyperloom R9700",
+    "summary_en": "The Hyperloom R9700 is an evidence-reader validation system designed for auditable AMD/local executions. It serves as a verification layer for computational integrity in trusted execution environments.",
+    "summary_es": "El Hyperloom R9700 es un sistema de validación de lectores de evidencia diseñado para ejecuciones AMD/locales auditables. Actúa como una capa de verificación para la integridad computacional en entornos de ejecución confiables.",
+    "family": "hyperloom-r9700",
+    "public_url": "https://github.com/Rafa-Innerchispa/hyperloom-r9700-evidence-reader",
+    "updated_at": "2026-12-11T20:30:42.438636+00:00"
+  },
+  {
+    "slug": "hackathons-and-labs",
+    "content_sha256": "38617ab41f6dbded8c1439fb2cc5908762a7db001a3c5688886ec369cb86807a",
+    "title_en": "Hackathons And Labs",
+    "title_es": "Hackatones y Laboratorios",
+    "summary_en": "InnerChispa Living Lab hosts hackathons and labs focused on developing sovereign local-first agentic infrastructure, operational AI products, and applied research and development.",
+    "summary_es": "InnerChispa Living Lab organiza hackatones y laboratorios dedicados al desarrollo de infraestructura agente local soberana, productos de IA operacionales y investigación aplicada.",
+    "family": "hackathons-and-labs",
+    "public_url": "https://github.com/Rafa-Innerchispa/Rafa-Innerchispa",
+    "updated_at": "2026-12-11T20:30:40.057249+00:00"
+  },
+  {
+    "slug": "creatorcore-studio",
+    "content_sha256": "089d378c379539067e3e59bed554c6bac4532c34e4f0c11eecd03780b353c4f9",
+    "title_en": "Creatorcore Studio",
+    "title_es": "Studio Creatorcore",
+    "summary_en": "InnerOS Local Studio for web design, development, and audiovisual production with local infrastructure.",
+    "summary_es": "Studio local InnerOS para diseño web, desarrollo y producción audiovisual con infraestructura local.",
+    "family": "creatorcore-studio",
+    "public_url": "https://github.com/Rafa-Innerchispa/inneros-local-studio",
+    "updated_at": "2026-12-11T20:30:37.975176+00:00"
+  }
+]

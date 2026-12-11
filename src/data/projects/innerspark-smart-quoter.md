@@ -4,7 +4,7 @@ brand: InnerSpark
 category: Autonomous Operations
 content_id: innerspark-smart-quoter
 created_at: '2026-07-14T15:00:00Z'
-demo_url: http://192.168.1.4:2026
+demo_url: https://lab.innerchispa.us
 github_url: https://github.com/Rafa-Innerchispa/innerspark-swarm-os-cursor-local
 images:
 - caption: Dashboard principal del Smart Quoter

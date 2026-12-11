@@ -1,0 +1,9 @@
+[Unit]
+Description=InnerChispa Living Lab Nightly Reconciliation & Atomic Build
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/rlopez/projects/innerchispa-living-portfolio
+Environment=PYTHONPATH=/home/rlopez/projects/innerchispa-living-portfolio/automation
+ExecStart=/usr/bin/python3 /home/rlopez/projects/innerchispa-living-portfolio/automation/reconcile_nightly.py
+ExecStartPost=/usr/bin/python3 /home/rlopez/projects/innerchispa-living-portfolio/automation/publish_atomic.py

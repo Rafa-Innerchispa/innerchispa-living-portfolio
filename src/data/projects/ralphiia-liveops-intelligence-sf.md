@@ -2,7 +2,7 @@
 brand: InnerChispa
 category: Autonomous Operations
 content_id: ralphiia-liveops-intelligence-sf
-demo_url: http://192.168.1.4:8788/liveops/
+demo_url: https://lab.innerchispa.us/liveops/
 github_url: https://github.com/Rafa-Innerchispa/ralphiia-liveops-intelligence
 maturity: Hackathon Submission
 provenance:

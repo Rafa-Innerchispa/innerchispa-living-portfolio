@@ -1,0 +1,69 @@
+---
+interface Props {
+  name: string;
+  status: string;
+  publicUrl: string;
+  meta?: string;
+}
+const { name, status, publicUrl, meta = '' } = Astro.props;
+const isOnline = status.startsWith('online');
+---
+<article class="lab-card">
+  <div class="lab-card-head">
+    <h3>{name}</h3>
+    <span class={`lab-badge ${isOnline ? 'online' : 'fallback'}`}>{status}</span>
+  </div>
+  {meta && <p class="lab-meta">{meta}</p>}
+  <a class="lab-link" href={publicUrl} target="_blank" rel="noopener noreferrer">
+    {publicUrl} →
+  </a>
+</article>
+
+<style>
+  .lab-card {
+    background: #0b1220;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 1.25rem;
+    color: #e2e8f0;
+  }
+  .lab-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .lab-card h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #f8fafc;
+  }
+  .lab-badge {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .lab-badge.online {
+    background: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    border: 1px solid rgba(52, 211, 153, 0.35);
+  }
+  .lab-badge.fallback {
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+  }
+  .lab-meta {
+    margin: 0.65rem 0;
+    font-size: 0.9rem;
+    color: #94a3b8;
+  }
+  .lab-link {
+    color: #22d3ee;
+    text-decoration: none;
+    font-size: 0.85rem;
+    word-break: break-all;
+  }
+</style>

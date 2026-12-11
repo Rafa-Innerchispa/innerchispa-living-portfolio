@@ -1,0 +1,57 @@
+{
+  "collected_at_utc": "2026-12-11T20:32:32.780839+00:00",
+  "labs": [
+    {
+      "id": "inneros-evolution",
+      "name": "InnerOS Evolution",
+      "public_url": "https://evolution.creatorcore.ai/",
+      "status": "offline",
+      "source_sha": "unknown",
+      "bedrock_mode": "STATIC"
+    },
+    {
+      "id": "innerspark-artificial-life-lab",
+      "name": "InnerSpark Artificial Life Lab",
+      "public_url": "https://lab.innerchispa.us/labs/artificial-life",
+      "status": "online",
+      "total_worlds_configured": 12,
+      "total_ticks_executed": 1424768,
+      "active_worlds": [
+        {
+          "world_id": "genesis",
+          "name": "Genesis",
+          "tick": 356198,
+          "population": 220,
+          "max_generation": 3657
+        },
+        {
+          "world_id": "scarcity",
+          "name": "Scarcity",
+          "tick": 356198,
+          "population": 180,
+          "max_generation": 3665
+        },
+        {
+          "world_id": "cooperation",
+          "name": "Cooperation",
+          "tick": 356198,
+          "population": 220,
+          "max_generation": 3641
+        },
+        {
+          "world_id": "rival_tribes",
+          "name": "Rival Tribes",
+          "tick": 356198,
+          "population": 230,
+          "max_generation": 3671
+        }
+      ]
+    },
+    {
+      "id": "creatorcore-studio",
+      "name": "CreatorCore Production Studio",
+      "public_url": "https://studio-privado.creatorcore.ai/",
+      "status": "online_private_sso"
+    }
+  ]
+}

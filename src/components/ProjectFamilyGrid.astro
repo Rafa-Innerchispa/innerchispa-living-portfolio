@@ -1,0 +1,69 @@
+---
+interface FamilyItem {
+  slug: string;
+  title_en: string;
+  title_es: string;
+  summary_en: string;
+  summary_es: string;
+  family: string;
+  public_url: string;
+}
+interface Props {
+  pages: FamilyItem[];
+}
+const { pages } = Astro.props;
+---
+<section class="family-grid">
+  {pages.map((p) => (
+    <article class="family-card">
+      <div class="family-tag">{p.family}</div>
+      <h3>{p.title_es} / {p.title_en}</h3>
+      <p>{p.summary_es}</p>
+      <p class="en-sub">{p.summary_en}</p>
+      <a href={p.public_url} target="_blank" rel="noopener noreferrer">{p.public_url} →</a>
+    </article>
+  ))}
+</section>
+
+<style>
+  .family-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+  .family-card {
+    background: #0b1220;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 1.2rem;
+    color: #e2e8f0;
+  }
+  .family-tag {
+    font-size: 0.72rem;
+    color: #22d3ee;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.4rem;
+  }
+  .family-card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    color: #f8fafc;
+  }
+  .family-card p {
+    margin: 0 0 0.5rem;
+    font-size: 0.88rem;
+    color: #cbd5e1;
+  }
+  .family-card .en-sub {
+    color: #94a3b8;
+    font-size: 0.84rem;
+  }
+  .family-card a {
+    color: #38bdf8;
+    font-size: 0.82rem;
+    text-decoration: none;
+    word-break: break-all;
+  }
+</style>
